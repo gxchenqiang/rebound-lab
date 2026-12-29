@@ -1,0 +1,14 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Rebound Lab · Compare a spring and a slow return</title><meta name=description content="Press and release two digital samples. See how drag changes a spring's motion on a live trace."><link rel=stylesheet href=paper.css>
+<main>
+<header><strong>◎ &nbsp; REBOUND LAB</strong> <span>01 / MOTION STUDIES</span></header>
+<h1>Same press.<br>Different release.</h1>
+<p>Hold the pad to flatten both samples, then let go. Look for the one that moves past its resting height. Adjust the drag and try again.</p>
+<section><div class=twins><article><b>01 &nbsp; Slow foam</b><div class=well><i></i></div></article><article><b>02 &nbsp; Spring</b><div class=well><i></i></div></article></div>
+<svg viewBox="0 0 650 135" role=img aria-label="Height after release, two seconds from left to right"><path d="M5 55H645 M5 5V125" stroke="#918d81" stroke-dasharray="4 4"/><polyline id=a stroke="#147268"/><polyline id=b stroke="#c8502d"/></svg>
+<small>Release <span>Height over two seconds</span> 2 s</small>
+<div class=ctrl><button id=pad>Hold to press</button><label>Spring drag <output></output><input type=range min=2 max=30 step=1 value=6></label></div>
+<p id=note aria-live=polite>Try a short tap first. Keyboard users can hold Space on the pad.</p></section>
+<h2>Find the quietest spring</h2><p>Increase the drag until the rust line stops crossing the dotted line. Now go further. The return starts to take longer again. This is a simplified spring model, not a measurement of real materials.</p>
+<p>For a tactile comparison, switch between Memory Foam and Jelly in the <a href="https://chillgamesclub.com/games/squishy-simulator/">Squishy Simulator</a>. Press the same spot near an ear of Mochi Cat, then watch just the last part of its return.</p>
+<footer>Rebound Lab &nbsp; / &nbsp; Browser motion exercise &nbsp; · &nbsp; Runs locally</footer>
+</main><script src=motion.js></script></html>
